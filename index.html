@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <!-- Metadatos -->
+    <meta charset="UTF-8"> <!-- para carácteres especiales del lenguaje -->
+    <meta name="author" content="Miranda Magalí Ibañez">
+    <meta name="description" content="Portfolio de Desarrollo Web de Miranda Magalí">
+    <meta name="keywords" content="HTML, CSS, Javascript, React">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Titulo -->
+    <title>Miranda Ibañez | Desarrollo Web Front-end</title>
+    <!-- Favicon -->
+     <link rel="icon" type="image/x-icon" href="img/brush.svg">
+    <!-- CDN bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <!-- iconos de bootstrap -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <!-- CSS-->
+     <link rel="stylesheet" href="styles.css">
+     <!-- GSAP -->
+     <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/gsap.min.js"></script>
+    <!-- google fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- barra de navegacion -->
+    <nav class="navbar navbar-expand-md navbar-light">
+        <div class="container-fluid">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar-toggler" aria-controls="navbarTogglerDemo01" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbar-toggler">
+                <ul class="navbar-nav d-flex justify-content-center align-items-center">
+                    <li class="nav-item">
+                    <a class="nav-link active" aria-current="page" href="#sobre-mi">Sobre mí</a>
+                    </li>
+                    <li class="nav-item">
+                    <a class="nav-link" href="#proyectos">Proyectos</a>
+                    </li>
+                    <li class="nav-item">
+                    <a class="nav-link" href="#testimonios">Testimonios</a>
+                    </li>
+                    <li class="nav-item">
+                    <a class="nav-link" href="#contacto">Contacto</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- seccion hero -->
+     <section class="hero align-items-stretch">
+        <div class="hero-principal d-flex flex-column justify-content-center align-items-center">
+            <h1 class="hero-texto"><span>¡Hola! soy</span><br> Miranda Ibañez</h1>
+            <h2 class="hero-texto">Estudiante de Diseño Digital y aspirante a Desarrolladora Web</h2>
+        </div>
+     </section>
+
+    <!-- seccion sobre mi -->
+    <section id="sobre-mi" class="sobre-mi seccion-oscura reveal">
+        <div class="contenedor">
+            <h2 class="seccion-titulo">Un poco sobre mí</h2>
+            <p class="seccion-texto">Soy estudiante de  la tecnicatura Diseño Digital en el <a href="https://www.instagram.com/ortargentina?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" rel="noopener noreferrer">Instituto Tecnológico de Educación Superior ORT Argentina</a>.
+                Tengo una fuerte inclinación hacia el desarrollo web, disfruto mucho de trabajar en todo el proceso de creación;
+                desde el diseño inicial hasta el desarrollo front-end.
+            </p>
+            <p class="seccion-texto">Actualmente estoy cursando el tercer cuatrimestre y continúo sumando conocimientos para crear mejores experiencias.
+            </p>
+        </div>
+    </section>
+
+    <!--Experiencia-->
+    <section class="experiencia seccion-clara reveal">
+        <div class="container text-center">
+            <h2 class="seccion-titulo">Mis habilidades</h2>
+            <div class="row">
+                <!-- Desarrollo web -->
+                <div class="column">
+                    <i class="bi bi-laptop"></i>
+                    <p class="experiencia-titulo">Desarrollo web</p>
+                    <p>Mi trabajo comienza en Figma, donde defino detalles visuales y me aseguro de mantener una buena accesibilidad. Continúo con el desarrollo para convertir los diseños en sitios webs reales.</p>
+                    <div class="badges-contenedor">
+                        <span class="badge text-bg-primary">HTML</span>
+                        <span class="badge text-bg-primary">CSS</span>
+                        <span class="badge text-bg-primary">Javascript</span>
+                        <span class="badge text-bg-primary">Bootstrap</span>
+                    </div>
+                </div>
+
+                <!-- estudiante -->
+                <div class="column">
+                    <i class="bi bi-laptop"></i>
+                    <p class="experiencia-titulo">Estudiante</p>
+                    <p>Complemento mi formación técnica con el manejo de estas herramientas de diseño. Las utilizo para prototipar sitios webs y para crear o manipular recursos visuales necesarios para las interfaces.</p>
+                    <div class="badges-contenedor">
+                        <span class="badge text-bg-primary">Figma Design</span>
+                        <span class="badge text-bg-primary">Illustrator</span>
+                        <span class="badge text-bg-primary">Photoshop</span>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- proyectos -->
+    <section id="proyectos" class="proyectos-recientes seccion-clara d-flex flex-column">
+        <h2 class="seccion-titulo texto-negro">Mis proyectos</h2>
+        <h3 class="seccion-descripcion">Estos son algunos proyectos que he creado recientemente</h3>
+
+        <!-- Galeria de proyectos -->
+         <div class="container text-center proyectos-contenedor">
+            <div class="row">
+                <!-- proyecto 1 -->
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="proyecto">
+                        <img src="img/proyecto1.png" alt="proyecto 1">
+                        <div class="overlay">
+                            <p>Proyecto 1</p>
+                            <div class="iconos-contenedor"> <!-- cambiar por link del proyecto -->
+                                <a href="https://github.com/mirandamagaliibanez-dot" target="_blank" rel="noopener noreferrer">
+                                    <i class="bi bi-github"></i>
+                                </a>
+                                <a href="https://www.freecodecamp.org/" target="_blank" rel="noopener noreferrer">
+                                    <i class="bi bi-laptop"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- proyecto 2 -->
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="proyecto">
+                        <img src="img/proyecto2.png" alt="proyecto 1">
+                        <div class="overlay">
+                            <p>Proyecto 2</p>
+                            <div class="iconos-contenedor"> <!-- cambiar por link del proyecto -->
+                                <a href="https://github.com/mirandamagaliibanez-dot" target="_blank" rel="noopener noreferrer">
+                                    <i class="bi bi-github"></i>
+                                </a>
+                                <a href="https://www.freecodecamp.org/" target="_blank" rel="noopener noreferrer">
+                                    <i class="bi bi-laptop"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- proyecto 3 -->
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="proyecto">
+                        <img src="img/proyecto3.png" alt="proyecto 1">
+                        <div class="overlay">
+                            <p>Proyecto 3</p>
+                            <div class="iconos-contenedor"> <!-- cambiar por link del proyecto -->
+                                <a href="https://github.com/mirandamagaliibanez-dot" target="_blank" rel="noopener noreferrer">
+                                    <i class="bi bi-github"></i>
+                                </a>
+                                <a href="https://www.freecodecamp.org/" target="_blank" rel="noopener noreferrer">
+                                    <i class="bi bi-laptop"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- proyecto 4 -->
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="proyecto">
+                        <img src="img/proyecto4.png" alt="proyecto 1">
+                        <div class="overlay">
+                            <p>Proyecto 4</p>
+                            <div class="iconos-contenedor"> <!-- cambiar por link del proyecto -->
+                                <a href="https://github.com/mirandamagaliibanez-dot" target="_blank" rel="noopener noreferrer">
+                                    <i class="bi bi-github"></i>
+                                </a>
+                                <a href="https://www.freecodecamp.org/" target="_blank" rel="noopener noreferrer">
+                                    <i class="bi bi-laptop"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- proyecto 5 -->
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="proyecto">
+                        <img src="img/proyecto5.png" alt="proyecto 1">
+                        <div class="overlay">
+                            <p>Proyecto 5</p>
+                            <div class="iconos-contenedor"> <!-- cambiar por link del proyecto -->
+                                <a href="https://github.com/mirandamagaliibanez-dot" target="_blank" rel="noopener noreferrer">
+                                    <i class="bi bi-github"></i>
+                                </a>
+                                <a href="https://www.freecodecamp.org/" target="_blank" rel="noopener noreferrer">
+                                    <i class="bi bi-laptop"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- proyecto 6 -->
+                <div class="col-12 col-md-6 col-lg-4 box">
+                    <div class="proyecto">
+                        <img src="img/proyecto6.png" alt="proyecto 1">
+                        <div class="overlay">
+                            <p>Proyecto 6</p>
+                            <div class="iconos-contenedor"> <!-- cambiar por link del proyecto -->
+                                <a href="https://github.com/mirandamagaliibanez-dot" target="_blank" rel="noopener noreferrer">
+                                    <i class="bi bi-github"></i>
+                                </a>
+                                <a href="https://www.freecodecamp.org/" target="_blank" rel="noopener noreferrer">
+                                    <i class="bi bi-laptop"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+         </div>
+
+<!--         
+         <a href="https://github.com/mirandamagaliibanez-dot" target="_blank" rel="noopener noreferrer" class="btn btn-info">
+            Ver más proyectos
+            <i class="bi bi-arrow-right-circle-fill"></i>
+        </a>
+ -->    </section>
+
+    <!-- Testimonios -->
+    <section id="testimonios" class="testimonios seccion-clara">
+        <h2 class="seccion-titulo">Testimonios</h2>
+        <h3 class="seccion-descripcion">Estos son algunos testimonios de mis compañeros/clientes</h3>
+
+        <!-- Carrusel -->
+        <div id="testimonios-carousel" class="carousel slide carousel-dark" data-bs-ride="carousel">
+            <div class="carousel-inner">
+
+                <div class="carousel-item active"> 
+                    <div class="container">
+                        <img src="img/cliente1.svg" alt="Foto de Gino" class="testimonio-imagen rounded-circle">
+                        <p class="testimonio-texto">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Pellentesque sit amet venenatis dolor. Mauris sit amet nisl vel enim mollis convallis.</p>
+                        <div class="testimonio-info">
+                            <p class="cliente">Gino</p>
+                            <p class="cargo">Gerente de proyectos en Desarrollo Web</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="carousel-item">
+                    <div class="container">
+                        <img src="img/cliente2.svg" alt="Foto de Nora" class="testimonio-imagen rounded-circle">
+                        <p class="testimonio-texto">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Pellentesque sit amet venenatis dolor. Mauris sit amet nisl vel enim mollis convallis.</p>
+                        <div class="testimonio-info">
+                            <p class="cliente">Nora</p>
+                            <p class="cargo">Gerente de DiseñaMiPáginaWeb</p>
+                        </div>
+                    </div>
+                </div>
+
+                
+                <div class="carousel-item">
+                    <div class="container">
+                        <img src="img/cliente3.svg" alt="Foto de Leonardo" class="testimonio-imagen rounded-circle">
+                        <p class="testimonio-texto">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Pellentesque sit amet venenatis dolor. Mauris sit amet nisl vel enim mollis convallis.</p>
+                        <div class="testimonio-info">
+                            <p class="cliente">Leonardo</p>
+                            <p class="cargo">Director de Aprende a Programar</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#testimonios-carousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Anterior</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#testimonios-carousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Siguiente</span>
+            </button>
+        </div>
+    </section>
+    
+    <!-- Contacto -->
+    <section id="contacto" class="contacto seccion-oscura">
+        <div class="container">
+            <div class="container text-center rectangulo d-flex justify-content-evenly">
+                <div class="row">
+                    <div class="col-12 col-md-4 seccion-titulo">
+                        ¡Hablemos!
+                    </div>
+                    <div class="col-12 col-md-4 descripcion">
+                        contactame para iniciar tu proyecto de desarrollo web y haré que tu visión se vuelva realidad
+                    </div>
+                    <div class="col-12 col-md-4">
+                        <a href="mailto:mirandamagaliibanez@gmail.com" class="btn-contacto">
+                            Contacto
+                            <i class="bi bi-envelope-check-fill"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+    </section>
+
+    <!-- Footer -->
+     <footer class="seccion-oscura d-flex flex-column align-items-center justify-content-center">
+        <img class="footer-logo" src="img/icono-blanco.svg" alt="Logo del Portfolio"> <!-- eliminar este icono -->
+        <p class="footer-texto text-center">Aprendo y creo todos los días.<br>Creemos un proyecto juntos</p>
+        <div class="iconos-redes-sociales d-flex flex-wrap align-items-center justify-content-center">
+            <a href="https://x.com/home" target="_blank" rel="noopener noreferrer">
+                <i class="bi bi-twitter-x"></i>
+            </a>
+            <a href="https://github.com/mirandamagaliibanez-dot" target="_blank" rel="noopener noreferrer">
+                <i class="bi bi-github"></i>
+            </a>
+            <a href="www.linkedin.com/in/miranda-magalí-ibañez-24bb62327" target="_blank" rel="noopener noreferrer">
+                <i class="bi bi-linkedin"></i>
+            </a>
+            <a href="https://www.instagram.com/magaliybanez.90/" target="_blank" rel="noopener noreferrer">
+                <i class="bi bi-instagram"></i>
+            </a>
+            <a href="mailto:mirandamagaliibanez@gmail.com" target="_blank" rel="noopener noreferrer">
+                <i class="bi bi-envelope"></i>
+            </a>
+        </div>
+        <div class="derechos-de-autor">Creado por Miranda Magalí Ibañez (2026) &#169;</div>
+     </footer>
+    <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <!-- GSAP PLUGIN SCROLL -->
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/ScrollTrigger.min.js"></script>
+
+</body>
+</html>
